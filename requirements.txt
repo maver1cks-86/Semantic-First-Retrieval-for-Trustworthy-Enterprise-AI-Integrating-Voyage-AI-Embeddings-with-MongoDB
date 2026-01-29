@@ -1,0 +1,8 @@
+pymongo
+python-dotenv
+voyageai
+tqdm
+nltk
+numpy
+groq
+scikit-learn
